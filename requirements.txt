@@ -1,0 +1,4 @@
+Telethon
+Flask
+requests
+python-telegram-bot
