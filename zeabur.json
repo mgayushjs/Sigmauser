@@ -1,0 +1,16 @@
+{
+  "services": [
+    {
+      "name": "web-bot",
+      "type": "web",
+      "start": "python bot.py",
+      "buildType": "nixpacks"
+    },
+    {
+      "name": "sigma-userbot",
+      "type": "worker",
+      "start": "python userbot.py",
+      "buildType": "nixpacks"
+    }
+  ]
+}
